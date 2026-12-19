@@ -1,0 +1,155 @@
+:root{
+  --asosiy:#0b3d91; --asosiy-2:#1559c4; --och:#e8f0fc; --fon:#f5f8fd;
+  --matn:#1b2a41; --kulrang:#5b6b82; --chegara:#d6e0ef; --oq:#fff;
+  --yashil:#1f8a4c; --qizil:#c0392b; --sariq:#f2b705;
+  --soya:0 2px 10px rgba(11,61,145,.08); --r:10px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif;color:var(--matn);background:var(--fon);line-height:1.65;font-size:17px}
+a{color:var(--asosiy-2);text-decoration:none}
+a:hover{text-decoration:underline}
+img,svg{max-width:100%}
+.konteyner{max-width:1120px;margin:0 auto;padding:0 18px}
+
+/* Сарлавҳа */
+.sarlavha{background:var(--asosiy);color:#fff;position:sticky;top:0;z-index:50;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.sarlavha .konteyner{display:flex;align-items:center;justify-content:space-between;min-height:64px;gap:16px}
+.logo{color:#fff;font-weight:700;font-size:1.45rem;letter-spacing:.5px;display:flex;align-items:center;gap:10px}
+.logo:hover{text-decoration:none}
+.logo .belgi{background:#fff;color:var(--asosiy);width:36px;height:36px;border-radius:8px;display:grid;place-items:center;font-size:1.1rem}
+.menyu{display:flex;gap:4px;list-style:none;margin:0;padding:0}
+.menyu a{color:#e3ecfb;padding:8px 12px;border-radius:6px;display:block;font-size:.97rem}
+.menyu a:hover,.menyu a.faol{background:rgba(255,255,255,.14);color:#fff;text-decoration:none}
+.menyu-tugma{display:none;background:none;border:1px solid rgba(255,255,255,.5);color:#fff;font-size:1.4rem;border-radius:6px;padding:2px 10px;cursor:pointer}
+
+/* Бош банер */
+.banner{background:linear-gradient(135deg,var(--asosiy) 0%,var(--asosiy-2) 100%);color:#fff;padding:56px 0 64px}
+.banner h1{margin:0 0 10px;font-size:2.2rem;line-height:1.25}
+.banner p{margin:0;max-width:720px;color:#dfe9fb;font-size:1.1rem}
+.banner .tugmalar{margin-top:24px;display:flex;gap:12px;flex-wrap:wrap}
+.sahifa-bosh{background:var(--asosiy);color:#fff;padding:28px 0}
+.sahifa-bosh h1{margin:0;font-size:1.7rem}
+.sahifa-bosh .yol{color:#bcd0f2;font-size:.92rem;margin-bottom:6px}
+.sahifa-bosh .yol a{color:#dfe9fb}
+
+.tugma{display:inline-block;padding:10px 20px;border-radius:8px;border:none;cursor:pointer;font-size:1rem;font-family:inherit;background:var(--asosiy-2);color:#fff}
+.tugma:hover{filter:brightness(1.08);text-decoration:none}
+.tugma.oq{background:#fff;color:var(--asosiy)}
+.tugma.chiziq{background:transparent;border:1px solid #fff;color:#fff}
+.tugma.ikkinchi{background:var(--och);color:var(--asosiy)}
+.tugma:disabled{opacity:.5;cursor:default}
+
+main{padding:36px 0 56px;min-height:60vh}
+h2.bolim{color:var(--asosiy);font-size:1.45rem;margin:0 0 18px;padding-bottom:8px;border-bottom:2px solid var(--och)}
+section+section{margin-top:44px}
+
+/* Карточкалар */
+.tor{display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.karta{background:var(--oq);border:1px solid var(--chegara);border-radius:var(--r);padding:22px;box-shadow:var(--soya);display:flex;flex-direction:column}
+.karta h3{margin:6px 0 8px;color:var(--asosiy);font-size:1.2rem}
+.karta p{margin:0 0 14px;color:var(--kulrang);flex:1}
+.karta .katta-belgi{font-size:2rem}
+a.karta:hover{text-decoration:none;border-color:var(--asosiy-2);transform:translateY(-2px);transition:.15s}
+
+/* Эълонлар */
+.elon{background:#fff;border-left:4px solid var(--asosiy-2);border-radius:0 var(--r) var(--r) 0;padding:16px 20px;box-shadow:var(--soya);margin-bottom:14px}
+.elon .sana{color:var(--kulrang);font-size:.88rem}
+.elon h3{margin:4px 0 6px;font-size:1.1rem;color:var(--asosiy)}
+.elon p{margin:0}
+
+/* Ички таблар */
+.tablar{display:flex;gap:6px;flex-wrap:wrap;border-bottom:2px solid var(--chegara);margin-bottom:24px}
+.tablar button{background:none;border:none;font:inherit;padding:10px 16px;cursor:pointer;color:var(--kulrang);border-bottom:3px solid transparent;margin-bottom:-2px}
+.tablar button.faol{color:var(--asosiy);border-bottom-color:var(--asosiy);font-weight:600}
+.tab-panel{display:none}
+.tab-panel.faol{display:block}
+
+/* Мавзулар рўйхати */
+.mavzu-royxat{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.mavzu-royxat a{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--chegara);border-radius:var(--r);padding:14px 18px;color:var(--matn)}
+.mavzu-royxat a:hover{border-color:var(--asosiy-2);text-decoration:none}
+.mavzu-royxat .raqam{background:var(--och);color:var(--asosiy);font-weight:700;min-width:40px;height:40px;border-radius:50%;display:grid;place-items:center}
+.mavzu-royxat .nom{flex:1}
+.nishon{font-size:.78rem;padding:3px 9px;border-radius:20px;white-space:nowrap}
+.nishon.tayyor{background:#e3f4ea;color:var(--yashil)}
+.nishon.kutilmoqda{background:#f0f2f5;color:var(--kulrang)}
+.nishon.parol{background:#fff4d6;color:#8a6500}
+
+/* Мавзу ичи */
+.mazmun{background:#fff;border:1px solid var(--chegara);border-radius:var(--r);padding:28px;box-shadow:var(--soya)}
+.mazmun h2,.mazmun h3{color:var(--asosiy)}
+.mazmun table{border-collapse:collapse;width:100%;margin:12px 0}
+.mazmun th,.mazmun td{border:1px solid var(--chegara);padding:8px 10px;text-align:left}
+.mazmun th{background:var(--och)}
+.mazmun blockquote{margin:14px 0;padding:12px 18px;background:var(--och);border-left:4px solid var(--asosiy-2);border-radius:0 8px 8px 0}
+.navigatsiya{display:flex;justify-content:space-between;gap:12px;margin-top:24px;flex-wrap:wrap}
+.bosh-xabar{text-align:center;padding:48px 20px;color:var(--kulrang)}
+.bosh-xabar .katta-belgi{font-size:2.6rem}
+
+/* Тест */
+.savol{border:1px solid var(--chegara);border-radius:var(--r);padding:16px 18px;margin-bottom:14px;background:#fff}
+.savol .s-matn{font-weight:600;margin-bottom:10px}
+.savol label{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border-radius:6px;cursor:pointer}
+.savol label:hover{background:var(--fon)}
+.savol label.togri{background:#e3f4ea;color:var(--yashil);font-weight:600}
+.savol label.xato{background:#fbe5e2;color:var(--qizil)}
+.natija{padding:20px;border-radius:var(--r);margin:18px 0;text-align:center;font-size:1.1rem}
+.natija .foiz{font-size:2.4rem;font-weight:700}
+.natija.yaxshi{background:#e3f4ea;color:var(--yashil)}
+.natija.orta{background:#fff4d6;color:#8a6500}
+.natija.past{background:#fbe5e2;color:var(--qizil)}
+
+/* Тақдимот */
+.slayd-oyna{border:1px solid var(--chegara);border-radius:var(--r);overflow:hidden;background:#fff}
+.slayd{aspect-ratio:16/9;padding:6% 7%;background:linear-gradient(160deg,#fff 60%,var(--och));display:flex;flex-direction:column;justify-content:center}
+.slayd h3{color:var(--asosiy);font-size:clamp(1.1rem,3vw,1.9rem);margin:0 0 14px}
+.slayd ul{margin:0;padding-left:1.2em;font-size:clamp(.9rem,2vw,1.2rem)}
+.slayd-boshqaruv{display:flex;align-items:center;justify-content:space-between;padding:10px 14px;background:var(--asosiy);color:#fff}
+.slayd-boshqaruv button{background:rgba(255,255,255,.15);border:none;color:#fff;padding:6px 14px;border-radius:6px;cursor:pointer;font:inherit}
+
+.video{position:relative;aspect-ratio:16/9;border-radius:var(--r);overflow:hidden;background:#000}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+/* Инфографика */
+.info-tor{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:14px 0}
+.info-blok{background:var(--och);border-radius:var(--r);padding:18px;text-align:center}
+.info-blok .katta{font-size:1.8rem;font-weight:700;color:var(--asosiy)}
+.bpmn{overflow-x:auto;background:#fff;border:1px solid var(--chegara);border-radius:var(--r);padding:12px;margin:14px 0}
+.bpmn svg{min-width:760px;display:block}
+
+/* Парол */
+.parol-oyna{max-width:420px;margin:30px auto;text-align:center;background:#fff;border:1px solid var(--chegara);border-radius:var(--r);padding:32px;box-shadow:var(--soya)}
+.parol-oyna input{width:100%;padding:11px 14px;border:1px solid var(--chegara);border-radius:8px;font:inherit;margin:14px 0 10px}
+.parol-oyna .xato-matn{color:var(--qizil);min-height:1.4em;font-size:.95rem}
+
+/* Глоссарий/Силлабус */
+.glossariy dt{font-weight:700;color:var(--asosiy);margin-top:14px}
+.glossariy dd{margin:4px 0 0;padding-bottom:12px;border-bottom:1px dashed var(--chegara)}
+.qidiruv{width:100%;max-width:380px;padding:10px 14px;border:1px solid var(--chegara);border-radius:8px;font:inherit;margin-bottom:10px}
+
+/* Портфолио ва алоқа */
+.aloqa-qator{display:flex;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--chegara)}
+.aloqa-qator .belgi{font-size:1.5rem;width:44px;height:44px;border-radius:50%;background:var(--och);display:grid;place-items:center}
+
+/* Пастки қисм */
+.pastki{background:#0a2a63;color:#b9c9e6;padding:28px 0;font-size:.93rem}
+.pastki .konteyner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.pastki a{color:#dfe9fb}
+
+/* Нусха олишдан ҳимоя */
+.himoya{-webkit-user-select:none;-moz-user-select:none;user-select:none;-webkit-touch-callout:none}
+.himoya img{pointer-events:none}
+@media print{body *{display:none !important}body::after{content:"Бу сайт материалларини чоп этиш тақиқланган.";display:block;padding:40px;font-size:20px}}
+
+/* Мобил */
+@media (max-width:820px){
+  body{font-size:16px}
+  .menyu-tugma{display:block}
+  .menyu{display:none;position:absolute;top:64px;left:0;right:0;background:var(--asosiy);flex-direction:column;padding:8px 12px 14px}
+  .menyu.ochiq{display:flex}
+  .banner{padding:38px 0 44px}
+  .banner h1{font-size:1.6rem}
+  .mazmun{padding:18px}
+  .tablar button{padding:8px 10px;font-size:.92rem}
+}
